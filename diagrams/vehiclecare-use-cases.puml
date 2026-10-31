@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+actor "Khách" as Guest
+actor "Chủ xe" as Owner
+rectangle "VehicleCare" {
+  usecase "UC01 — Quản lý đăng ký và phiên" as UC01
+  usecase "UC02 — Quản lý xe" as UC02
+  usecase "UC03 — Quản lý ODO" as UC03
+  usecase "UC04 — Quản lý nhiên liệu" as UC04
+  usecase "UC05 — Dịch vụ và hoàn thành plan" as UC05
+  usecase "UC06 — Thiết lập kế hoạch" as UC06
+  usecase "UC07 — Trạng thái và nhắc hạn" as UC07
+  usecase "UC08 — Tra cứu lịch sử" as UC08
+  usecase "UC09 — Dashboard và báo cáo" as UC09
+  usecase "UC10 — Hồ sơ và cài đặt" as UC10
+}
+Guest -- UC01
+Owner -- UC01
+Owner -- UC02
+Owner -- UC03
+Owner -- UC04
+Owner -- UC05
+Owner -- UC06
+Owner -- UC07
+Owner -- UC08
+Owner -- UC09
+Owner -- UC10
+@enduml
