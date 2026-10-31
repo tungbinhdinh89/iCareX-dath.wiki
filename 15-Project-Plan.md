@@ -1,82 +1,110 @@
-# 15 — Kế hoạch cá nhân và backlog
+# 15 — Kế hoạch cá nhân và backlog đến 05/12/2026
 
-## Cách tổ chức một người
+## Mục tiêu và ràng buộc
 
-Người thực hiện chịu trách nhiệm toàn bộ phân tích, UI, backend, test, DevOps và tài liệu. Dùng một GitHub Project, một backlog, WIP tối đa **một Issue triển khai chính**. Phân loại công việc theo vai trò để theo dõi khối lượng, không tạo thành viên hoặc reviewer giả.
+Deadline nghiệm thu được chốt là **05/12/2026**. Từ ngày lập kế hoạch
+31/10/2026, dự án còn 36 ngày lịch, vì vậy đây là kế hoạch tăng tốc cho một
+người thực hiện với sự hỗ trợ của Copilot agent. Không tạo reviewer, team hay
+vai trò giả; chủ repository chịu trách nhiệm quyết định, tích hợp, chạy kiểm
+thử và nộp sản phẩm.
 
-Chưa có deadline/quỹ giờ thực tế trong yêu cầu này. Lịch dưới đây dùng 14 tuần tương đối, là **đề xuất lập kế hoạch**, không xác nhận lịch học phần. Tuần 1–2 nghiên cứu/chọn công nghệ và tuần 3–4 use case/scenario tương ứng các mốc người dùng đã cung cấp. Ngày nộp còn lại phải kiểm tra theo lớp.
+Hiện trạng đã kiểm kê:
 
-## Milestone và đầu ra
+- Backend ASP.NET Core 10/Clean Architecture, entity, migration, domain rules,
+  health endpoint và test nền tảng đã có.
+- Frontend React/Vite vẫn là prototype dùng mock data trong bộ nhớ.
+- Auth, API nghiệp vụ, nối frontend–backend, worker nhắc, CI và triển khai
+  production chưa hoàn thành.
+- Wiki/spec đã mô tả FR01–FR12, NFR01–NFR10 và AT01–AT17; các mục này là mục
+  tiêu cần kiểm chứng, không được xem là đã đạt chỉ vì đã viết tài liệu.
 
-| Mốc | Tuần tương đối | Công việc | Điều kiện ra mốc |
-|---|---|---|---|
-| M0 — Discovery | 1–2 | EP01, desk research, giả định, scope dự kiến | Nguồn rõ, không giả kết quả, quyết định có lý do |
-| M1 — Design | 3–4 | Stories, UC/scenario, BR/NFR, dữ liệu, ADR, thử form | Phạm vi và test mục tiêu rõ; auth thống nhất |
-| M2 — Dữ liệu cơ bản | 5–7 | Skeleton/CI, auth, xe, ODO, fuel | I1 chạy FE→API→DB, ownership và transaction có test |
-| M3 — Bảo dưỡng | 8–10 | Service, plan, evaluator, completion, notifications | I2 khép kín vòng nhắc→thực hiện→kỳ tiếp theo |
-| M4 — Hoàn thiện | 11–12 | Timeline, báo cáo, settings, usability, hardening | I3 đủ FR, dữ liệu đối chiếu đúng |
-| M5 — Nghiệm thu | 13–14 | Performance, restore, deploy, báo cáo/slide/demo, dự phòng | Có kết quả AT/NFR và gói bàn giao tái lập |
+Để bảo vệ deadline, v1 chỉ tập trung vào luồng giá trị đã chốt: đăng nhập →
+quản lý xe/ODO → ghi fuel/service → tính hạn và completion → lịch sử/báo cáo →
+kiểm thử và bàn giao. Mobile riêng, GPS/OBD, OCR, email/push, đội xe, thanh
+toán và các mở rộng trong trang 10 không nằm trong lịch này.
 
-Test và tài liệu làm cùng feature, không dồn toàn bộ tới M5. Khoảng cuối để sửa lỗi, không dành cho thêm tính năng lớn. Nếu công việc đã có skeleton, kiểm kê thực tế để đóng task tương ứng có bằng chứng, không tự đánh dấu hoàn tất theo giả định.
+## Lịch theo tuần và mốc kiểm chứng
 
-## Backlog dự kiến
-
-Mã Txx là mã lập kế hoạch, **chưa phải số GitHub Issue đã tạo**. Owner của mọi task là người thực hiện; trạng thái khởi tạo là Backlog cho tới khi kiểm tra đầu ra thật.
-
-| Task | Công việc / đầu ra | Phụ thuộc | Mốc | Ước lượng tương đối |
+| Mốc | Thời gian | Phạm vi chính | Đầu ra bắt buộc | Điều kiện qua mốc |
 |---|---|---|---|---|
-| T01 | Setup repo, Wiki, Project, nguồn yêu cầu | — | M0 | S |
-| T02 | Thực hiện EP01, tổng hợp phỏng vấn ẩn danh | T01 | M0 | M |
-| T03 | Desk research 5 alternatives, quyết định scope | T01 | M0 | M |
-| T04 | Stories, UC, BR/NFR, mô hình dữ liệu, đồng bộ auth | T02,T03 | M1 | L |
-| T05 | Prototype nhỏ và EP02–EP05 | T04 | M1 | M |
-| T06 | Skeleton layer, Compose dev, CI build/test | T04 | M2 | M |
-| T07 | Identity/JWT/session/owner + integration tests | T06 | M2 | L |
-| T08 | Xe + archive/restore + UI | T07 | M2 | M |
-| T09 | ODO invariant/version, test chuỗi quá khứ | T08 | M2 | L |
-| T10 | Fuel CRUD/idempotency + form + test | T09 | M2 | M |
-| T11 | Service nhiều dòng/transaction + UI | T09 | M3 | L |
-| T12 | Plan CRUD/pause/resume + baseline validation | T09 | M3 | M |
-| T13 | Strategy/evaluator + test ngày/km/biên | T12 | M3 | L |
-| T14 | Completion/sửa lịch sử/domain events | T11,T13 | M3 | L |
-| T15 | Worker/inbox/dedup/supersede + FE | T14 | M3 | L |
-| T16 | Timeline lọc/phân trang/nguồn hoạt động | T10,T11 | M4 | M |
-| T17 | Dashboard/reports DAO + bảng/biểu đồ đối chiếu | T10,T11 | M4 | M |
-| T18 | Profile/settings/responsive/error states | T07,T15 | M4 | M |
-| T19 | E2E, ownership/concurrency/security regression | T10,T14,T15,T18 | M4–M5 | L |
-| T20 | Đo NFR05, backup/restore, deploy/health/log | T17,T19 | M5 | L |
-| T21 | Báo cáo, slide, demo script, traceability cuối | T20 | M5 | M |
+| M0 — Baseline | 31/10–01/11 | Chốt scope, issue, Project, kiểm kê code, CI tối thiểu | Baseline hiện trạng, board, tiêu chí demo | Không còn task không có owner/AC; chạy được build/test nền |
+| M1 — Nền tảng truy cập | 02/11–08/11 | Auth/session, ownership, xe, archive/restore, API contract | API auth + vehicle thật, migration, integration tests | Hai tài khoản không đọc chéo; lỗi 401/403/409 rõ |
+| M2 — Dữ liệu chi phí | 09/11–15/11 | ODO, fuel, service nhiều dòng, transaction/idempotency | CRUD API và test invariant/rollback; FE form lõi | Luồng ghi dữ liệu thật qua API, không còn mock trên luồng lõi |
+| M3 — Bảo dưỡng và nhắc | 16/11–22/11 | Plan, evaluator, completion, worker/inbox | Tính hạn và kỳ kế tiếp, chống trùng/restart | Demo được nhắc → hoàn thành → kỳ tiếp theo; AT07–AT09 có bằng chứng |
+| M4 — Trải nghiệm và đối chiếu | 23/11–29/11 | FE integration, timeline, dashboard/report, settings | Màn hình v1, lọc/phân trang, bảng/biểu đồ khớp API | Luồng chính responsive; AT10, AT12, AT14–AT15 chạy đạt |
+| M5 — Nghiệm thu và bàn giao | 30/11–05/12 | E2E, security, NFR, backup/restore, deploy, báo cáo/demo | Test report, evidence, README/OpenAPI, slide/script, release | Checkout sạch chạy được; không còn blocker; nộp trước 05/12 |
 
-S/M/L chỉ để so sánh, không phải giờ đã cam kết. Trước khi kéo vào To Do, tách task L thành phần 1–2 buổi có đầu ra kiểm tra được; hiệu chỉnh lịch theo quỹ giờ thật.
+Mỗi tuần chừa tối thiểu một buổi cho sửa lỗi và cập nhật bằng chứng. Nếu một
+mốc trễ, đóng băng mở rộng và ưu tiên luồng chính, ownership, toàn vẹn dữ liệu
+và tài liệu bàn giao; không giảm yêu cầu bảo mật để bù lịch.
 
-## Workflow
+## Backlog cam kết
 
-Backlog → To Do → In Progress → Review → Done. Review là self-review có checklist và kết quả CI; không giả đây là review độc lập. Việc bị chặn giữ trạng thái phù hợp, gắn nhãn Blocked và ghi lý do/việc cần để mở chặn.
+Mã Txx là mã truy vết trong Wiki; số Issue được ghi lại sau khi tạo trên
+GitHub. Tất cả task có **Owner: chủ repository + Copilot agent hỗ trợ theo
+phạm vi được giao**. Trạng thái ban đầu là Backlog; không đánh dấu Done nếu
+chưa có output và bằng chứng.
 
-Mỗi Issue chứa mục tiêu, FR/US/NFR, phạm vi, checklist, Acceptance Criteria, phụ thuộc, milestone, đầu ra/test và thời gian dự kiến. PR nhỏ giúp xem diff dù chỉ một người. Không bắt buộc tự approve PR theo cơ chế reviewer bên ngoài.
+| Task | Issue | Công việc / đầu ra kiểm tra được | Phụ thuộc | Hạn | Mốc | Size |
+|---|---:|---|---|---|---|---|
+| T01 | [#1](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/1) | Baseline repo, scope, Project, CI/build-test tối thiểu và issue map | — | 01/11 | M0 | S |
+| T02 | [#2](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/2) | Auth/session/JWT, ownership, ProblemDetails, API contract và integration test | T01 | 08/11 | M1 | L |
+| T03 | [#3](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/3) | Vehicle archive/restore và ODO invariant/version, migration + API/UI | T02 | 10/11 | M1 | L |
+| T04 | [#4](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/4) | Fuel và service nhiều dòng: CRUD, transaction, idempotency, rollback | T03 | 15/11 | M2 | L |
+| T05 | [#5](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/5) | Maintenance plan, baseline, evaluator Time/Distance/Either và trạng thái | T03,T04 | 19/11 | M3 | L |
+| T06 | [#6](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/6) | Completion, tính lại lịch, inbox/worker/dedup và browser permission fallback | T04,T05 | 22/11 | M3 | L |
+| T07 | [#7](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/7) | Nối FE với API: login, xe, ODO, fuel, service, loading/error/empty states | T02,T04 | 26/11 | M4 | L |
+| T08 | [#8](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/8) | Plan/notification UI, timeline, filter/pagination, dashboard/report/settings | T06,T07 | 29/11 | M4 | L |
+| T09 | [#9](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/9) | CI đầy đủ, E2E/ownership/concurrency/security, NFR05/NFR06/NFR09/NFR10 | T06,T08 | 02/12 | M5 | L |
+| T10 | [#10](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/10) | Compose/deploy/health, migration, backup/restore, logging và checkout sạch | T09 | 03/12 | M5 | M |
+| T11 | [#11](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/11) | Traceability, test report expected/actual, README/OpenAPI, báo cáo/slide/demo | T09,T10 | 04/12 | M5 | M |
+| T12 | [#12](https://github.com/tungbinhdinh89/Vehicles_management_dath/issues/12) | UAT cuối, sửa blocker, tag/release và bàn giao trước deadline | T11 | 05/12 | M5 | M |
 
-## Definition of Ready
+Task L phải được tách thành commit/PR nhỏ theo vertical slice, nhưng vẫn giữ
+một WIP tối đa **một việc triển khai chính**. T07 và T08 có thể chạy song song
+ở mức chuẩn bị giao diện, nhưng không được tích hợp khi contract/API liên quan
+chưa đạt T02–T06.
 
-- Hiểu mục tiêu và mã yêu cầu.
+## Workflow và cách dùng GitHub Project
+
+Board: [VehicleCare — Delivery 05/12/2026](https://github.com/users/tungbinhdinh89/projects/1).
+Dùng các trạng thái mặc định của GitHub Project: **Todo → In Progress → Done**.
+Backlog/Ready được thể hiện bằng Todo và dependency; Review là self-review có
+checklist và kết quả CI; Blocked được ghi bằng label hoặc comment nêu rõ lý do.
+Không giả đây là review độc lập. Chỉ chủ repository và Copilot agent làm việc;
+issue được gắn mốc trong tiêu đề/body và liên kết dependency bằng `blocked-by`.
+
+Mỗi Issue phải có mục tiêu, phạm vi không làm, FR/US/NFR liên quan, acceptance
+criteria, phụ thuộc, deadline, output/test và bằng chứng cần cập nhật. Khi
+agent hoàn thành một phần, chủ repository kiểm tra diff, chạy lệnh xác nhận và
+quyết định chuyển trạng thái.
+
+### Definition of Ready
+
+- Có mục tiêu và mã yêu cầu rõ.
 - Có acceptance criteria, dữ liệu test và nhánh lỗi chính.
-- Phụ thuộc sẵn sàng; không còn câu hỏi chặn triển khai.
-- Khối lượng đủ nhỏ và có slot thời gian.
+- Phụ thuộc đã Done hoặc đã có kế hoạch tích hợp cụ thể.
+- Khối lượng đủ nhỏ để tạo output kiểm chứng trong một đến hai buổi.
 
-## Definition of Done
+### Definition of Done
 
-- Chạy được luồng đúng phạm vi; xử lý quyền, validation và lỗi liên quan.
-- Test phù hợp chạy đạt, CI xanh, self-review diff.
-- Migration/OpenAPI/tài liệu thay đổi được cập nhật.
-- Có bằng chứng đầu ra, không chỉ ảnh giao diện.
-- Issue và traceability phản ánh thực tế; không còn lỗi chặn acceptance criteria.
+- Luồng đúng phạm vi chạy qua API thật; có ownership, validation và lỗi liên quan.
+- Test phù hợp chạy đạt; self-review diff và ghi môi trường/kết quả.
+- Migration/OpenAPI/tài liệu backend liên quan được cập nhật.
+- Có evidence (log/test report/screenshot hoặc URL), không chỉ mô tả giao diện.
+- Traceability, issue và changelog phản ánh đúng trạng thái; không có blocker.
 
-## Nhịp kiểm soát cá nhân
+## Nhịp kiểm soát và bàn giao
 
-Đầu tuần chọn việc theo dependency và giờ có thể dành. Cuối tuần ghi đã làm, trở ngại, actual effort và cập nhật dự báo. Sau mỗi milestone chạy lại luồng demo hoàn chỉnh. Nếu trễ, ưu tiên sửa nguyên nhân và hoãn mở rộng; không hạ yêu cầu bảo mật/toàn vẹn để kịp làm trang trí.
+Cuối mỗi ngày làm việc ghi commit, actual effort, blocker và dự báo ngày hoàn
+thành vào Issue. Cuối mỗi tuần chạy lại demo end-to-end và cập nhật ma trận
+truy vết. Ngày 04/12 là hạn đóng tính năng; ngày 05/12 chỉ dành cho UAT cuối,
+sửa blocker đã biết và nộp.
 
-## Bàn giao
-
-Source, migration/seed, Compose, README, Wiki/spec/rules, UC và sơ đồ, OpenAPI, test report có expected/actual/Pass-Fail, báo cáo học phần, slide và video/kịch bản demo khi cần. Repository/Project URL, tên/MSSV và deadline được người thực hiện điền trước công bố.
+Gói bàn giao gồm source, migration/seed giả, Compose, README, Wiki/spec/rules,
+OpenAPI, test report có expected/actual/Pass-Fail, báo cáo học phần, slide,
+kịch bản demo, link repository và GitHub Project. Không đưa credential thật
+vào seed, log, issue hay tài liệu.
 
 ---
 [Trang chủ](Home) · [Kế hoạch](15-Project-Plan) · [Truy vết](16-Traceability)

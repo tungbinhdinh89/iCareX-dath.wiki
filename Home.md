@@ -6,7 +6,7 @@ VehicleCare là ứng dụng quản lý chi phí nhiên liệu, sửa chữa, b�
 
 ## Trạng thái và mục đích
 
-Wiki phiên bản 1.0, ngày 30/10/2026, là bản nền tảng trước implementation. Đã có định hướng, đặc tả và quy tắc kỹ thuật; tài liệu này bổ sung phân tích sản phẩm, kế hoạch nghiên cứu và backlog cá nhân. Chưa có bằng chứng phỏng vấn, kiểm thử usability hoặc nghiệm thu chức năng được cung cấp. Prototype dùng mock data, nếu có, không được xem là hệ thống đã hoàn thành.
+Wiki phiên bản 1.0, ngày 31/10/2026, là bản nền tảng trước implementation. Đã có định hướng, đặc tả và quy tắc kỹ thuật; tài liệu này bổ sung phân tích sản phẩm, kế hoạch nghiên cứu và backlog cá nhân. Deadline nghiệm thu là **05/12/2026**. Chưa có bằng chứng phỏng vấn, kiểm thử usability hoặc nghiệm thu chức năng được cung cấp. Prototype dùng mock data, nếu có, không được xem là hệ thống đã hoàn thành.
 
 Người thực hiện là **một sinh viên**, đảm nhiệm phân tích, thiết kế, lập trình, kiểm thử, triển khai và viết báo cáo. Người dùng thử cung cấp phản hồi; giảng viên hướng dẫn góp ý học thuật, không được mặc định là người review mọi thay đổi code.
 
@@ -20,8 +20,8 @@ Người thực hiện là **một sinh viên**, đảm nhiệm phân tích, thi
 
 | Tài nguyên | Trạng thái |
 |---|---|
-| Repository mã nguồn | Chưa cung cấp URL; điền sau khi chọn repository chính |
-| GitHub Project | Chưa cung cấp URL; dùng board cá nhân |
+| Repository mã nguồn | [tungbinhdinh89/Vehicles_management_dath](https://github.com/tungbinhdinh89/Vehicles_management_dath) |
+| GitHub Project | [VehicleCare — Delivery 05/12/2026](https://github.com/users/tungbinhdinh89/projects/1), private board cá nhân |
 | Đặc tả và quy tắc | Đề xuất đặt `docs/spec.md`, `docs/rules.md` trong repository |
 | Bằng chứng nghiên cứu | Đề xuất `docs/research/`; chỉ công khai bản đã ẩn danh |
 | Prototype/demo | Chưa cung cấp URL; ghi rõ mock hoặc tích hợp backend thật |
@@ -39,8 +39,8 @@ Không bắt buộc lập GitHub Organization chỉ để phục vụ tài liệ
 
 ## Những việc cần chốt tiếp
 
-- Họ tên/MSSV và lịch nộp thực tế của học phần.
-- Quỹ thời gian mỗi tuần và ngày bắt đầu kế hoạch.
+- Họ tên/MSSV và xác nhận lịch nộp thực tế của học phần.
+- Quỹ thời gian thực tế mỗi tuần; kế hoạch tăng tốc hiện tính từ 31/10/2026.
 - Người tham gia nghiên cứu phù hợp.
 - Đồng bộ phần auth của spec cũ sang quyết định Identity + JWT trong rules.
 - Kiểm chứng trải nghiệm phải đăng nhập lại khi reload trong phương án token chỉ giữ ở bộ nhớ.
