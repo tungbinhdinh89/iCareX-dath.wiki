@@ -5,8 +5,9 @@
 Khách đăng ký/đăng nhập. Chủ xe đã xác thực quản lý dữ liệu của mình. Worker là thành phần nội bộ, không phải người dùng hoặc admin. Backend, database và giao diện thuộc ranh giới VehicleCare.
 
 Use-case diagram UML được cung cấp riêng trong `diagrams/vehiclecare-use-cases.svg` và nguồn PlantUML `.puml` của gói tài liệu. Khi đưa lên Wiki, chép thư mục `diagrams` cùng các trang.
+/Users/nguyenstephen/Downloads/VehicleCare-GitHub-Wiki/wiki/diagrams/vehiclecare-use-cases.svg
 
-![Use-case diagram](diagrams/vehiclecare-use-cases.svg)
+
 
 ## Danh mục use case
 
