@@ -1,8 +1,8 @@
-# VehicleCare — Nền tảng dự án
+# iCareX — Nền tảng dự án
 
 **Đồ án tổng hợp chuyên ngành Công nghệ phần mềm · Dự án cá nhân · Web app trước, mobile trong tương lai.**
 
-VehicleCare là ứng dụng quản lý chi phí nhiên liệu, sửa chữa, bảo dưỡng và nhắc hạn chăm sóc xe máy, ô tô cá nhân. Dữ liệu được tổ chức theo từng xe; người dùng nhập ODO và các hoạt động thực tế để theo dõi lịch sử, chi phí và kỳ bảo dưỡng.
+iCareX là ứng dụng quản lý chi phí nhiên liệu, sửa chữa, bảo dưỡng và nhắc hạn chăm sóc xe máy, ô tô cá nhân. Dữ liệu được tổ chức theo từng xe; người dùng nhập ODO và các hoạt động thực tế để theo dõi lịch sử, chi phí và kỳ bảo dưỡng.
 
 ## Trạng thái và mục đích
 
@@ -21,7 +21,7 @@ Người thực hiện là **một sinh viên**, đảm nhiệm phân tích, thi
 | Tài nguyên | Trạng thái |
 |---|---|
 | Repository mã nguồn | [tungbinhdinh89/Vehicles_management_dath](https://github.com/tungbinhdinh89/Vehicles_management_dath) |
-| GitHub Project | [VehicleCare — Delivery 05/12/2026](https://github.com/users/tungbinhdinh89/projects/1), private board cá nhân |
+| GitHub Project | [iCareX — Delivery 05/12/2026](https://github.com/users/tungbinhdinh89/projects/1), private board cá nhân |
 | Đặc tả và quy tắc | Đề xuất đặt `docs/spec.md`, `docs/rules.md` trong repository |
 | Bằng chứng nghiên cứu | Đề xuất `docs/research/`; chỉ công khai bản đã ẩn danh |
 | Prototype/demo | Chưa cung cấp URL; ghi rõ mock hoặc tích hợp backend thật |
@@ -47,7 +47,7 @@ Không bắt buộc lập GitHub Organization chỉ để phục vụ tài liệ
 
 ## Mục lục
 
-- [VehicleCare — Nền tảng dự án](Home)
+- [iCareX — Nền tảng dự án](Home)
 - [01 — Vấn đề và định hướng giải pháp](01-Project-Direction)
 - [02 — Lựa chọn web trước, mobile sau](02-Platform-Rationale)
 - [03 — Giả định và rủi ro](03-Critical-Assumptions)

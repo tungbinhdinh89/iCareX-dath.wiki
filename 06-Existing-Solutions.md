@@ -8,7 +8,7 @@ Desk research ngày 30/10/2026 dựa trên trang chính thức của ba sản ph
 
 **Nguồn EV01:** [fuel.io](https://www.fuel.io/).
 
-Trang sản phẩm mô tả ghi nhiên liệu, theo dõi chi phí, nhắc dịch vụ và timeline. Nhóm chức năng này gần với nhật ký sử dụng xe của VehicleCare.
+Trang sản phẩm mô tả ghi nhiên liệu, theo dõi chi phí, nhắc dịch vụ và timeline. Nhóm chức năng này gần với nhật ký sử dụng xe của iCareX.
 
 **Bài học thiết kế của tác giả:** nên có luồng ghi nhanh và một lịch sử thống nhất. Chỉ sao chép tên tính năng không tạo khác biệt. Chưa đánh giá trực tiếp ngôn ngữ, thao tác nhập hoặc mức phù hợp với người dùng mục tiêu.
 
@@ -34,7 +34,7 @@ Nguồn liệt kê lịch bảo dưỡng, lịch sử dịch vụ, work orders, 
 
 Ưu điểm về mặt thiết kế: linh hoạt, dễ xem dữ liệu và sửa cấu trúc. Đổi lại, người lập bảng tự duy trì công thức, kiểm tra quan hệ và quy trình nhắc; nếu có script thì phải bảo trì thêm. Không khẳng định mọi bảng tính đều không thể nhắc tự động.
 
-**Bài học:** VehicleCare phải chứng minh ích lợi của kiểm tra ODO, liên kết dịch vụ với kế hoạch và báo cáo thống nhất, thay vì chỉ thay bảng tính bằng form.
+**Bài học:** iCareX phải chứng minh ích lợi của kiểm tra ODO, liên kết dịch vụ với kế hoạch và báo cáo thống nhất, thay vì chỉ thay bảng tính bằng form.
 
 ## 5. Sổ tay/hóa đơn kết hợp lịch nhắc ngày
 
@@ -46,7 +46,7 @@ Nguồn liệt kê lịch bảo dưỡng, lịch sử dịch vụ, work orders, 
 
 ## Tổng hợp cơ hội và quyết định
 
-| Bài học | Tác động đến VehicleCare |
+| Bài học | Tác động đến iCareX |
 |---|---|
 | Nhóm chức năng đã có trên thị trường | Không tuyên bố ý tưởng độc nhất hoặc đã tìm thấy khoảng trống thị trường |
 | Dữ liệu nguồn liên quan trực tiếp lịch nhắc | Chỉ completion hợp lệ mới chuyển kỳ; sửa lịch sử phải tính lại |

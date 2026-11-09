@@ -2,7 +2,7 @@
 
 ## Nguồn yêu cầu
 
-Giữ mã FR/NFR/AT của đặc tả VehicleCare để truy vết. Tóm tắt dưới đây đủ để lập backlog; `spec.md` là đặc tả chi tiết, `rules.md` là quy tắc kỹ thuật. Phần cookie của spec cũ cần đồng bộ sang Identity + JWT theo rules; Wiki này dùng quyết định JWT. Chưa sửa trực tiếp hai file nguồn trong gói này.
+Giữ mã FR/NFR/AT của đặc tả iCareX để truy vết. Tóm tắt dưới đây đủ để lập backlog; `spec.md` là đặc tả chi tiết, `rules.md` là quy tắc kỹ thuật. Phần cookie của spec cũ cần đồng bộ sang Identity + JWT theo rules; Wiki này dùng quyết định JWT. Chưa sửa trực tiếp hai file nguồn trong gói này.
 
 ## Yêu cầu chức năng
 

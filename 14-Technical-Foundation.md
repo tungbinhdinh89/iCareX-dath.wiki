@@ -72,10 +72,10 @@ Token FE chỉ giữ memory, reload phải login lại; không localStorage/sess
 
 ```text
 src/frontend/
-src/backend/VehicleCare.Domain/
-src/backend/VehicleCare.Application/
-src/backend/VehicleCare.Infrastructure/
-src/backend/VehicleCare.Api/
+src/backend/iCareX.Domain/
+src/backend/iCareX.Application/
+src/backend/iCareX.Infrastructure/
+src/backend/iCareX.Web.Api/
 tests/unit/
 tests/integration/
 tests/e2e/

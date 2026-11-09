@@ -2,10 +2,10 @@
 
 ## Tác nhân và ranh giới
 
-Khách đăng ký/đăng nhập. Chủ xe đã xác thực quản lý dữ liệu của mình. Worker là thành phần nội bộ, không phải người dùng hoặc admin. Backend, database và giao diện thuộc ranh giới VehicleCare.
+Khách đăng ký/đăng nhập. Chủ xe đã xác thực quản lý dữ liệu của mình. Worker là thành phần nội bộ, không phải người dùng hoặc admin. Backend, database và giao diện thuộc ranh giới iCareX.
 
-Use-case diagram UML được cung cấp riêng trong `diagrams/vehiclecare-use-cases.svg` và nguồn PlantUML `.puml` của gói tài liệu. Khi đưa lên Wiki, chép thư mục `diagrams` cùng các trang.
-![Use-case diagram](diagrams/vehiclecare-use-cases.svg)
+Use-case diagram UML được cung cấp riêng trong `diagrams/icarex-use-cases.svg` và nguồn PlantUML `.puml` của gói tài liệu. Khi đưa lên Wiki, chép thư mục `diagrams` cùng các trang.
+![Use-case diagram](diagrams/icarex-use-cases.svg)
 
 
 

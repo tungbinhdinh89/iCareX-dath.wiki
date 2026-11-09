@@ -67,7 +67,7 @@ chưa đạt T02–T06.
 
 ## Workflow và cách dùng GitHub Project
 
-Board: [VehicleCare — Delivery 05/12/2026](https://github.com/users/tungbinhdinh89/projects/1).
+Board: [iCareX — Delivery 05/12/2026](https://github.com/users/tungbinhdinh89/projects/1).
 Dùng các trạng thái mặc định của GitHub Project: **Todo → In Progress →
 In Review → Done**. Backlog/Ready được thể hiện bằng Todo và dependency;
 Blocked được ghi bằng label hoặc comment nêu rõ lý do. Không giả đây là review

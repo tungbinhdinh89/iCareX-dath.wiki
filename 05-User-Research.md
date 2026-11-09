@@ -8,7 +8,7 @@ Tại ngày lập Wiki, **chưa có cuộc phỏng vấn, khảo sát hoặc phi
 
 | ID | Loại | Nội dung | Có thể kết luận | Không thể kết luận |
 |---|---|---|---|---|
-| EV01 | Tài liệu sản phẩm Fuelio | Có chức năng theo dõi nhiên liệu, chi phí, timeline và nhắc dịch vụ | Có giải pháp đang mô tả nhóm chức năng tương tự | Chủ xe mục tiêu sẽ dùng VehicleCare |
+| EV01 | Tài liệu sản phẩm Fuelio | Có chức năng theo dõi nhiên liệu, chi phí, timeline và nhắc dịch vụ | Có giải pháp đang mô tả nhóm chức năng tương tự | Chủ xe mục tiêu sẽ dùng iCareX |
 | EV02 | FAQ Drivvo | Có dịch vụ, nhắc theo ngày/km và liên kết thực hiện với nhắc tiếp theo | Có tiền lệ cho mô hình dữ liệu và luồng nhắc | Người dùng Việt Nam muốn chuyển ứng dụng |
 | EV03 | Trang tính năng Fleetio | Có lịch bảo dưỡng, lịch sử và nghiệp vụ đội xe | Bài toán doanh nghiệp có phạm vi rộng hơn | Cá nhân cần toàn bộ tính năng đội xe |
 | AN01 | Phân tích của tác giả | Bảng tính và sổ tay là phương án thay thế có thể dùng | Có phương án tối giản để so sánh | Đây là thói quen phổ biến nếu chưa phỏng vấn |

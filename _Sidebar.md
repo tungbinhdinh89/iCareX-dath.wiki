@@ -1,6 +1,6 @@
-## VehicleCare
+## iCareX
 
-- [VehicleCare — Nền tảng dự án](Home)
+- [iCareX — Nền tảng dự án](Home)
 - [01 — Vấn đề và định hướng giải pháp](01-Project-Direction)
 - [02 — Lựa chọn web trước, mobile sau](02-Platform-Rationale)
 - [03 — Giả định và rủi ro](03-Critical-Assumptions)
